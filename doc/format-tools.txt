@@ -13,7 +13,7 @@ CONTENTS                                                        *format-tools*
 ==============================================================================
 QUICK START                                          *format-tools-quickstart*
 
-Requires Neovim 0.11+. Install formatter executables separately. LSP
+Requires Neovim 0.13.0+. Install formatter executables separately. LSP
 formatting requires a capable attached server.
 
 >lua
@@ -146,7 +146,7 @@ are rejected.
 ==============================================================================
 BEHAVIOR AND EXAMPLES           *format-tools-reference-behavior-and-examples*
 
-Transactional buffer formatting for Neovim 0.11+.
+Transactional buffer formatting for Neovim 0.13.0+.
 
 >lua
     require("format_tools").setup({

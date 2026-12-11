@@ -10,7 +10,7 @@ Transactional buffer formatting with external tools and native LSP.
 
 ## Requirements
 
-Neovim **0.11+**. Install formatter executables separately. LSP formatting requires a capable attached server.
+Neovim **0.13.0+**. Install formatter executables separately. LSP formatting requires a capable attached server.
 
 ## Installation
 

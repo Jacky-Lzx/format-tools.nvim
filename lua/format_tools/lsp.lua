@@ -17,7 +17,7 @@ end
 function M.start(item, ctx, opts, config, done)
   local client, cancelled, request_id, delivered = item.client, false, nil, false
   local params = {
-    textDocument = { uri = vim.uri_from_bufnr(ctx.bufnr) },
+    textDocument = { uri = vim.uri.from_buf(ctx.bufnr) },
     options = vim.tbl_extend(
       "force",
       { tabSize = ctx.shiftwidth, insertSpaces = ctx.expandtab },

@@ -9,6 +9,7 @@ local function buffer(buf)
 end
 
 function M.setup(opts)
+  assert(vim.fn.has("nvim-0.13.0") == 1, "format-tools.nvim requires Neovim 0.13.0+")
   assert(opts == nil or type(opts) == "table", "format-tools.nvim: setup expects a table")
   opts = vim.deepcopy(opts or {})
   local config = require("format_tools.config").normalize(opts)
